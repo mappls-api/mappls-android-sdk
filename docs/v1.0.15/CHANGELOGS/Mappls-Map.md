@@ -1,3 +1,6 @@
+## v8.3.5, 16 December 2026
+- Implemented security enhancements
+
 ## v8.3.4, 03 November 2026
 - Change parameter `searchType` to `global` in Autosuggest Request  
 - Added `responseLang` in Poi Along the Route Request  
